@@ -29,7 +29,7 @@ who supports their work?, and why do people choose to become RSEs?
 
 ### Community across disciplines
 
-The first question is: Where do RSEs work? The 2022 data shows RSEs working
+The first question is: where do RSEs work? The 2022 data shows RSEs working
 across a wide range of disciplines. From Computer Science, Physics and
 Astronomy, Geography and Environmental Science, Mathematics, to many, many
 others. There isn't one specific discipline, we seem to exist wherever research
@@ -37,26 +37,26 @@ needs software.
 
 ### How are RSEs typically testing software?
 
-Then the question was: How are RSEs typically testing software? Across the
+Then the question was: how are RSEs typically testing software? Across the
 years, we see a shift towards from no formal testing to more developer-led and
 automated testing practices.
 
 ### How do RSEs track the history of their work?
 
-Up next: How do RSEs track the history of their work? In 2017, 24% of
+Up next: how do RSEs track the history of their work? In 2017, 24% of
 respondents reported using no version control. By 2022, that had fallen to just
 3%. And around 87% reported using Git.
 
 ### Who waters the roots?
 
-Now we come to something less technical, but perhaps more fundamental: Who
-waters the roots? How is RSE work supported? We see a reduction in work being
+Now we come to something less technical, but perhaps more fundamental: who
+waters the roots? how is RSE work supported? We see a reduction in work being
 done on a volunteer basis, alongside an improvement in institutional support
 along the years.
 
 ### Why do RSEs choose to be an RSE?
 
-And finally: Why do people choose to become RSEs? The strongest motivations
+And finally: why do people choose to become RSEs? The strongest motivations
 include: the opportunity to develop software, freedom to choose working
 practices, the desire to work in a research environment, and to advance
 research.
