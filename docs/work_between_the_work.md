@@ -116,7 +116,8 @@ behind it.
 
 ## From a tree to a forest
 
-How do all these individual contributions become something bigger? I want to
+Now the other question arises: Do the individual contributions lose their
+significance when combined into a larger whole? Not necessarily. I want to
 explore that through a small example from the Japanese language. In Japanese,
 the character for tree is 木. The character 林, hayashi, meaning woods or a
 grove, combines two tree elements. And 森, mori, meaning forest, combines three.
@@ -138,13 +139,19 @@ specialism by working with a data professional.
 
 _Source: My artwork made by tearing and layering different magazine images._
 
-I want to bring in another example, this time from an artistic exercise. I made
+I want to bring in another example, this time from an artistic exercise to share
+how the dRTP leadership can spot and integrate diverse contributions. I made
 this picture by tearing pieces out of different magazines and layering them
 together. The different pieces originally came from different pages, images and
 contexts. There is a person, a landscape, birds, a digital-looking pattern,
 other people in the distance and a phrase. Individually, these are just
 fragments. However, when they are placed together, they start to make a picture
 that can be interpreted and connected together with a shared context.
+
+The process of bringing these fragments together to form a coherent picture is
+the most challenging part. It requires seeing connections, understanding context
+and being able to integrate diverse elements into a meaningful whole. It can be
+difficult but still immensely rewarding.
 
 I think this is where our dRTP leaders have a particularly important role to
 play. Within an institution, there may be people with very different technical
@@ -190,20 +197,22 @@ crew to work together:
 ## A community that is already taking shape
 
 We need to not start from zero. There is already national investment in the UK
-and community-led projects doing some brilliant ground work. For example, the [UK
-DRI CAKE](https://www.cake.ac.uk/) project is explicitly focused on knowledge exchange and sustainable
-collaboration across the DRI landscape. Its Knowledge Exchange Fellowships are
-one way of supporting people to champion and enable that work.
+and community-led projects doing some brilliant ground work. For example, the
+[UK DRI CAKE](https://www.cake.ac.uk/) project is explicitly focused on
+knowledge exchange and sustainable collaboration across the DRI landscape. Its
+Knowledge Exchange Fellowships are one way of supporting people to champion and
+enable that work.
 
-[DisCouRSE](https://discourse-network.github.io/) is another example, focusing on leadership and career pathways across
-the dRTP roles. The [Institute for Research Software](https://www.software.ac.uk/), previously the Software
-Sustainability Institute, continues to support research software and the people
-and communities behind it.
+[DisCouRSE](https://discourse-network.github.io/) is another example, focusing
+on leadership and career pathways across the dRTP roles. The
+[Institute for Research Software](https://www.software.ac.uk/), previously the
+Software Sustainability Institute, continues to support research software and
+the people and communities behind it.
 
 And we are also seeing communities responding to changes in the technical
-landscape. [AI Carpentry](https://aicarpentry.org/about-us/), for example, is bringing educators and domain experts
-together to discuss how generative AI is changing teaching and computational
-research skills.
+landscape. [AI Carpentry](https://aicarpentry.org/about-us/), for example, is
+bringing educators and domain experts together to discuss how generative AI is
+changing teaching and computational research skills.
 
 ## What will your verse be?
 
