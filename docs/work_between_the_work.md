@@ -209,6 +209,8 @@ research skills.
 
 These words from Walt Whitman are a nice way to think about our community.
 
+![Quote from Walt Whitman](img/quote.png
+
 There is already a powerful play happening across our community. We are all
 contributing in different ways. Some contributions are visible. Others happen
 quietly, between projects, between teams and between institutions. But they all
