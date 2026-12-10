@@ -24,8 +24,8 @@ way to look at RSE survey data mapping it through that lens of community.
 
 For this analysis, I looked at survey data from 2016 to 2022, to see how the rse
 role and community have changed over the time. And I focused on five questions:
-Where do RSEs work?, How do they test software?, How do they track their work?,
-Who supports their work?, and Why do people choose to become RSEs?
+where do RSEs work?, how do they test software?, how do they track their work?,
+who supports their work?, and why do people choose to become RSEs?
 
 ### Community across disciplines
 
