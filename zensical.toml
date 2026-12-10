@@ -12,6 +12,7 @@ repo_name = "SaranjeetKaur/knowledge_exchange_drtp"
 
 nav = [
   { "Welcome!" = "index.md" },
+  { "What have we learnt from the RSE journey so far?" = "rse_journey_so_far.md" },
   { "Can We Make Knowledge Exchange Simpler?" = "knowledge_exchange_simpler.md" },
   { "The Work Between the Work" = "work_between_the_work.md" },
 ]
