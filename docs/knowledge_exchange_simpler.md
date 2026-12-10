@@ -7,7 +7,7 @@ icon: simple/markdown
 I presented this talk at "People, Planet and Performance: Women shaping the
 future of HPC" event organised by [Computacentre](http://www.computacenter.com)
 and [WHPC](https://womeninhpc.org/) London at
-[The Bridge](https://www.thebridge-uk.org/), London on 12th November 2026.
+[The Bridge](https://www.thebridge-uk.org/), London in November 2026.
 
 The presentation started with a simple question: Can we make knowledge exchange,
 or let's say, learning and sharing simpler? There is never enough time to do all
