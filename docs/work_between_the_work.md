@@ -57,6 +57,8 @@ easy!"_, basically, just get into a boat, pick up an oar, and learn how to row.
 Only to realise, Uh-Oh, there is so much more to it!
 
 ![Image source: https://www.stainesboatclub.co.uk/single-post/2019/12/03/Staines-Womens-8-on-British-Rowing-Website](img/rowing.png)
+_Image source:
+https://www.stainesboatclub.co.uk/single-post/2019/12/03/Staines-Womens-8-on-British-Rowing-Website_
 
 Beyond just moving an oar through the water, it was about listening,
 coordinating, trusting the people around you, understanding your place in the
@@ -70,7 +72,8 @@ one small part of what makes the boat move.
 In an 8+ setting, there are eight rowers and a coxswain. Everyone has a
 position, and every position contributes to how the boat moves.
 
-![Image source: https://bumps.camfm.co.uk/?boat](img/boat.png.jpg)
+![Image source: https://bumps.camfm.co.uk/?boat](img/boat.png) _Image source:
+https://bumps.camfm.co.uk/?boat_
 
 - The stroke seat, at the back of the boat, sets the rhythm. The other rowers
   follow that rhythm.
@@ -132,6 +135,7 @@ specialism by working with a data professional.
 ## Grounding
 
 ![My artwork made by tearing and layering different magazine images.](img/grounding.png)
+_Source: My artwork made by tearing and layering different magazine images._
 
 I want to bring in another example, this time from an artistic exercise. I made
 this picture by tearing pieces out of different magazines and layering them
@@ -185,18 +189,18 @@ crew to work together:
 ## A community that is already taking shape
 
 We need to not start from zero. There is already national investment in the UK
-and community-led projects doing some brilliant ground work. For example, the UK
-DRI CAKE project is explicitly focused on knowledge exchange and sustainable
+and community-led projects doing some brilliant ground work. For example, the [UK
+DRI CAKE](https://www.cake.ac.uk/) project is explicitly focused on knowledge exchange and sustainable
 collaboration across the DRI landscape. Its Knowledge Exchange Fellowships are
 one way of supporting people to champion and enable that work.
 
-DisCouRSE is another example, focusing on leadership and career pathways across
-the dRTP roles. The Institute for Research Software, previously the Software
+[DisCouRSE](https://discourse-network.github.io/) is another example, focusing on leadership and career pathways across
+the dRTP roles. The [Institute for Research Software](https://www.software.ac.uk/), previously the Software
 Sustainability Institute, continues to support research software and the people
 and communities behind it.
 
 And we are also seeing communities responding to changes in the technical
-landscape. AI Carpentry, for example, is bringing educators and domain experts
+landscape. [AI Carpentry](https://aicarpentry.org/about-us/), for example, is bringing educators and domain experts
 together to discuss how generative AI is changing teaching and computational
 research skills.
 
