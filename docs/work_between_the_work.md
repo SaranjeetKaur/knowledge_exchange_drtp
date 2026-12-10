@@ -134,7 +134,8 @@ specialism by working with a data professional.
 
 ## Grounding
 
-![My artwork made by tearing and layering different magazine images.](img/grounding.png)
+![My artwork made by tearing and layering different magazine images.](img/grounding.png){width=50%}
+
 _Source: My artwork made by tearing and layering different magazine images._
 
 I want to bring in another example, this time from an artistic exercise. I made
