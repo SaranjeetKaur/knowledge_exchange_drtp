@@ -56,6 +56,8 @@ guidance. I went into it thinking about rowing as a sport, read _"it would be
 easy!"_, basically, just get into a boat, pick up an oar, and learn how to row.
 Only to realise, Uh-Oh, there is so much more to it!
 
+![Image source: https://www.stainesboatclub.co.uk/single-post/2019/12/03/Staines-Womens-8-on-British-Rowing-Website](path/to/image.jpg)
+
 Beyond just moving an oar through the water, it was about listening,
 coordinating, trusting the people around you, understanding your place in the
 boat, and being aware of what everyone else was doing.
@@ -67,6 +69,8 @@ one small part of what makes the boat move.
 
 In an 8+ setting, there are eight rowers and a coxswain. Everyone has a
 position, and every position contributes to how the boat moves.
+
+![Image source: https://bumps.camfm.co.uk/?boat](path/to/image.jpg)
 
 - The stroke seat, at the back of the boat, sets the rhythm. The other rowers
   follow that rhythm.
@@ -126,6 +130,8 @@ they collaborate with an HPC specialist. An HPC specialist does not lose their
 specialism by working with a data professional.
 
 ## Grounding
+
+![My artwork made by tearing and layering different magazine images.](path/to/image.jpg)
 
 I want to bring in another example, this time from an artistic exercise. I made
 this picture by tearing pieces out of different magazines and layering them
