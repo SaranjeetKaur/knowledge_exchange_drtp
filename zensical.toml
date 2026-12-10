@@ -1,13 +1,13 @@
 [project]
-site_url = "https://www.example.com/"
-site_name = "Documentation"
+site_url = "https://saranjeetkaur.github.io/knowledge_exchange_drtp/"
+site_name = "Knowledge Exchange within dRTP community"
 # site_description = "Your project description"
-# site_author = "Your name"
+site_author = "Saranjeet Kaur Bhogal"
 
-# copyright = "Copyright &copy; 2026 Your name"
+copyright = "Copyright &copy; 2026 Saranjeet Kaur Bhogal"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
+repo_url = "https://github.com/SaranjeetKaur/knowledge_exchange_drtp"
+repo_name = "SaranjeetKaur/knowledge_exchange_drtp"
 # edit_uri = "edit/main/docs/"
 
 nav = [
