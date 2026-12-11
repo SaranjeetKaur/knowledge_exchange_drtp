@@ -10,6 +10,8 @@ Sheffield, UK. It is based on an analysis of the international RSE survey data
 from 2016-2022, looking at how the RSE role and community have changed over the
 period.
 
+![Reflection on the RSE journey](img/reflection.png){width=50%}
+
 ## Why Warli?
 
 The analysis was a bit of a reflection exercise for me. I used Warli art as a
